@@ -1,0 +1,19 @@
+{
+    "patches": [
+        {
+            "label": "2025-10-06_01-55-23",
+            "content": "@@ -84,17 +84,16 @@\n species:\n- \n str, sou\n@@ -95,17 +95,16 @@\n , sound:\n- \n str) -%3E \n",
+            "lines": "46"
+        },
+        {
+            "label": "2025-10-06_01-56-42",
+            "content": "@@ -60,17 +60,17 @@\n %0A    def\n- \n+_\n __init__\n@@ -351,21 +351,17 @@\n f.sound%0A\n-    \n %0A\n+\n     def \n@@ -450,17 +450,16 @@\n f.age %3E=\n- \n 4):%0A    \n@@ -497,17 +497,16 @@\n species%7D\n- \n morreu%22)\n@@ -539,17 +539,16 @@\n %0A    def\n- \n __str__(\n@@ -615,15 +615,9 @@\n d%7D%22%0A\n-    %0A  \n+%0A\n %0Aani\n@@ -632,17 +632,16 @@\n imal(%22%22,\n- \n %22%22)%0Awhil\n@@ -702,16 +702,17 @@\n Str.spli\n+n\n t()%0A    \n@@ -734,16 +734,17 @@\n = %22end%22:\n+ \n %0A       \n@@ -834,32 +834,39 @@\n %22$%7BcommandStr%7D%22)\n+       \n %0A        animal \n@@ -1134,32 +1134,32 @@\n $%7BcommandStr%7D%22)%0A\n+\n         print(an\n@@ -1175,10 +1175,8 @@\n Sound())\n-%0A%0A\n",
+            "lines": "46"
+        },
+        {
+            "label": "2025-10-06_01-58-42",
+            "content": "class Animal:\n    species: str\n    age: int\n    sound: str\n\n    def __init__(self, species: str, sound: str) -> None:\n        self.species = species\n        self.age = 0\n        self.sound = sound\n\n    def makeSound(self) -> str:\n        if self.age == 0:\n            return \"---\"\n        if self.age == 4:\n            return \"RIP\"\n        return self.sound\n    \n    def ageBy(self, increment: int) -> None:\n        self.age += increment\n        if (self.age >= 4):\n            print(f\"warning: {self.species} morreu\")\n            self.age = 4\n\n    def __str__(self):\n        return f\"{self.species}:{self.age}:{self.sound}\"\n    \n  \nanimal = Animal(\"\", \"\")\nwhile True:\n    commandStr = input()\n    command = commandStr.split()\n    if command[0] == \"end\":\n        print(f\"${commandStr}\")\n        break\n    if command[0] == \"init\":\n        print(f\"${commandStr}\")\n        animal = Animal(command[1], command[2])\n    if command[0] == \"show\":\n        print(f\"${commandStr}\")\n        print(animal)\n    if command[0] == \"grow\":\n        print(f\"${commandStr}\")\n        animal.ageBy(int(command[1]))\n    if command[0] == \"noise\":\n        print(f\"${commandStr}\")\n        print(animal.makeSound())\n\n",
+            "lines": "47"
+        }
+    ]
+}

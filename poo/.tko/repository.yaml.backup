@@ -1,0 +1,25 @@
+remote: https://github.com/qxcodepoo/arcade/blob/master/Readme.md
+lang: py
+filter:
+- BLOCO_A
+- BLOCO_B
+version: 0.0.1
+database: database
+expanded:
+- campanha-principal
+- bloco_b-primeiras-classes
+tasks:
+  toalha: '{rate:100, human:meu_primo_me_ajudou_, guide:_assisti_um_pouo_da_aula_gravada,
+    alone:4, study:60}'
+  animal: '{rate:100, guide:ajuda_das_aulas_gravadas, alone:10, study:50}'
+  carro: '{rate:100, iagen:ajuda_do_gpt_para_corrigir_um_bug_no_final, alone:9, study:45}'
+  calculadora: '{rate:100, iagen:copilot_para_tirar_duvidas_sobre_a_logica, alone:10,
+    study:30}'
+  enxugar: '{rate:100, iagen:ajuda_do_gpt, study:5}'
+flags:
+  quests: 0
+  tracks: 0
+  tasks: 0
+  graph: 0
+  xray: 0
+index: enxugar

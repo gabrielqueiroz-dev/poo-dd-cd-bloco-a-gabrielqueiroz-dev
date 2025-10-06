@@ -1,6 +1,6 @@
 ---
-nomeAluno: "Seu nome"
-matricula: "Digite sua matrícula aqui por obséquio"
+nomeAluno: "Pedro Gabriel Queiroz"
+matricula: "581205"
 ---
 
 # Configurações iniciais no codespace
